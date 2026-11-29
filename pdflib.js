@@ -1,1 +1,1 @@
-(function(){var t="";["p1.txt","p2.txt","p3.txt"].forEach(function(n){var x=new XMLHttpRequest();x.open("GET",n,false);x.send();if(x.status!==200)throw new Error("lib "+n);t+=x.responseText});var s=document.createElement("script");s.text=t;document.head.appendChild(s)})();
+(function(){var t="";["p1.txt","p2.txt","p3.txt"].forEach(function(n){var x=new XMLHttpRequest();x.open("GET",n,false);x.send();if(x.status!==200)throw new Error("lib "+n);t+=x.responseText.replace(/\n$/,"")});var s=document.createElement("script");s.text=t;document.head.appendChild(s)})();
